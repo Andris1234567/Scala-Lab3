@@ -1,0 +1,60 @@
+2026.12.17 20:21:01 INFO  Tracing is disabled for protocol LSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at c:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\.metals\lsp.trace.json or C:\Users\andri\AppData\Local\scalameta\metals\cache\lsp.trace.json
+2026.12.17 20:21:02 INFO  logging to files C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\.metals\metals.log
+2026.12.17 20:21:02 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts' for client Visual Studio Code 1.150.0.
+2026.12.17 20:21:02 INFO  Memory monitor started
+2026.12.17 20:21:02 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 20:21:03 INFO  no build target found for C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\Scala_LD3\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 20:21:19 INFO  no build target found for C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\Scala_LD3\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 20:21:19 INFO  Attempting to connect to the build server...
+2026.12.17 20:21:19 INFO  Running BSP server List(C:/Program Files/scala-cli-x86_64-pc-win32/scala-cli.exe, bsp, --json-options, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-options-v2.json, --json-launcher-options, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-launcher-options.json, --envs-file, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-envs.json, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts)
+2026.12.17 20:21:20 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\.metals\bsp.trace.json or C:\Users\andri\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.12.17 20:21:20 INFO  BSP server: Checking https://repo1.maven.org/maven2/org/
+2026.12.17 20:21:20 INFO  BSP server: Failed to check https://repo1.maven.org/maven2/org/
+2026.12.17 20:21:20 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/
+2026.12.17 20:21:20 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/
+2026.12.17 20:21:20 INFO  BSP server: Checking https://repo1.maven.org/maven2/org/scalameta/
+2026.12.17 20:21:20 INFO  BSP server: Failed to check https://repo1.maven.org/maven2/org/scalameta/
+2026.12.17 20:21:20 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scalameta/
+2026.12.17 20:21:20 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scalameta/
+2026.12.17 20:21:20 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/maven-metadata.xml
+2026.12.17 20:21:20 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/maven-metadata.xml
+2026.12.17 20:21:20 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/4.17.4/semanticdb-scalac_2.13.16-4.17.4.pom
+2026.12.17 20:21:20 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/4.17.4/semanticdb-scalac_2.13.16-4.17.4.pom
+2026.12.17 20:21:20 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/4.17.4/semanticdb-scalac_2.13.16-4.17.4.jar
+2026.12.17 20:21:20 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scalameta/semanticdb-scalac_2.13.16/4.17.4/semanticdb-scalac_2.13.16-4.17.4.jar
+2026.12.17 20:21:21 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16-sources.jar
+2026.12.17 20:21:21 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16-sources.jar
+2026.12.17 20:21:22 INFO  time: Connected to build server in 2.77s
+2026.12.17 20:21:22 INFO  Connected to Build server: scala-cli v1.19.0
+2026.12.17 20:21:22 INFO  compiling scala_ld3_projekts_a3543771e5 (1 scala source)
+2026.12.17 20:21:24 INFO  time: compiled Scala_LD3_projekts_a3543771e5 in 1.75s
+2026.12.17 20:21:26 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 20:21:27 INFO  time: indexed workspace in 5.45s
+2026.12.17 20:22:51 INFO  Skipping reload with status 'Installed'
+2026.12.17 20:23:43 INFO  compiling scala_ld3_projekts_a3543771e5 (1 scala source)
+2026.12.17 20:23:45 INFO  time: compiled Scala_LD3_projekts_a3543771e5 in 1.5s
+2026.12.17 20:23:59 INFO  compiling scala_ld3_projekts_a3543771e5 (1 scala source)
+2026.12.17 20:24:00 INFO  time: compiled Scala_LD3_projekts_a3543771e5 in 1.07s
+Dec 17, 2026 8:24:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 92
+2026.12.17 20:24:31 INFO  compiling scala_ld3_projekts_a3543771e5 (1 scala source)
+2026.12.17 20:24:32 INFO  time: compiled Scala_LD3_projekts_a3543771e5 in 1.2s
+2026.12.17 20:24:48 INFO  Shutting down server
+2026.12.17 20:24:48 INFO  Memory monitor stopped
+2026.12.17 20:24:48 INFO  shutting down Metals
+2026.12.17 20:24:48 INFO  Shut down connection with build server.
+2026.12.17 20:24:48 INFO  BSP server: Dec 17, 2026 8:24:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+2026.12.17 20:24:48 INFO  BSP server: WARNING: Notification threw an exception: {
+2026.12.17 20:24:48 INFO  Exiting server
+2026.12.17 20:47:16 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts' for client Visual Studio Code 1.150.0.
+2026.12.17 20:47:16 INFO  Memory monitor started
+2026.12.17 20:47:16 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 20:47:17 INFO  no build target found for C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\Scala_LD3\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 20:47:18 INFO  Attempting to connect to the build server...
+2026.12.17 20:47:18 INFO  Running BSP server List(C:/Program Files/scala-cli-x86_64-pc-win32/scala-cli.exe, bsp, --json-options, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-options-v2.json, --json-launcher-options, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-launcher-options.json, --envs-file, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts/.scala-build/ide-envs.json, C:/Users/andri/OneDrive/Desktop/Scala_LD3_projekts)
+2026.12.17 20:47:18 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\andri\OneDrive\Desktop\Scala_LD3_projekts\.metals\bsp.trace.json or C:\Users\andri\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.12.17 20:47:18 INFO  time: Connected to build server in 1.04s
+2026.12.17 20:47:19 INFO  Connected to Build server: scala-cli v1.19.0
+2026.12.17 20:47:19 INFO  time: Imported build in 0.11s
+2026.12.17 20:47:22 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 20:47:22 INFO  time: indexed workspace in 3.44s

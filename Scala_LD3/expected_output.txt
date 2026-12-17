@@ -1,0 +1,31 @@
+Sagaidāmā izvade (nav faktisks izpildes žurnāls):
+
+=== 1. uzdevums ===
+fibs(10) = 1, 2, 3, 5, 8, 13, 21, 34, 55, 89
+fibs(0) = List()
+Pārbaudes izturētas.
+
+=== 2. uzdevums ===
+Pasta indeksi: 12345
+Pārbaudes izturētas.
+
+=== 3. uzdevums ===
+Scala 2: safeDiv atgriešanas tips ir Any
+safeDiv(5, 0) = None
+safeDiv(5, 2) = 2
+Pārbaudes izturētas.
+
+=== 4. uzdevums ===
+map: List(None, Some(5), Some(2))
+flatten: List(5, 2)
+Pārbaudes izturētas.
+
+=== 5. uzdevums ===
+-5 -> Negative
+0 -> Zero
+7 -> Positive
+Pārbaudes izturētas.
+
+=== 6. uzdevums ===
+The answer is 6
+Pārbaudes izturētas.
